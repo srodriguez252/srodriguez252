@@ -17,7 +17,7 @@ I've worked with large volumes of records where a data error directly affects re
 - **ETL/ELT:** Python (pandas), PySpark / Spark SQL, Pentaho Data Integration
 - **Databases:** SQL Server (T-SQL), PostgreSQL (PL/pgSQL)
 - **Data quality & governance:** quality checks, cross-validation, historical traceability with SCD Type 2
-- **Development:** Java, Spring Boot, Docker, Git/GitLab
+- **Development:** Java EE (EJB, JPA, JSF), Git/GitLab, Apache JMeter (load testing)
 
 ### Projects & certification
 
@@ -28,5 +28,9 @@ I've worked with large volumes of records where a data error directly affects re
 ### Toolbox
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,postgres,java,spring,docker,aws,git,gitlab" />
+  <img src="https://skillicons.dev/icons?i=python,postgres,java,docker,aws,git,gitlab" />
 </p>
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/sebastian-rodriguez-gallo/)
